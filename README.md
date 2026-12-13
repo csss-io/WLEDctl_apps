@@ -23,9 +23,16 @@ con un certificado de Microsoft, la primera vez Windows avisa con «Windows prot
 información → Ejecutar de todas formas**. La app se actualiza sola desde la web (Ajustes → Estado) cuando sale una
 versión nueva.
 
-**Mac.** Abre el `.dmg` y arrastra wledctl a Aplicaciones. Como no está firmada por Apple, la primera vez macOS no
-la deja abrir: ve a **Ajustes del Sistema → Privacidad y seguridad** y pulsa **Abrir igualmente** (o clic derecho
-sobre la app → Abrir). Las versiones nuevas se avisan en la web; se descargan e instalan igual que la primera.
+**Mac.** Abre el `.dmg` y arrastra wledctl a Aplicaciones. Como aún no está firmada por Apple, la primera vez macOS
+dice que «no ha podido verificar que wledctl no contenga software malicioso»:
+
+1. Pulsa **Aceptar** (no «Trasladar a la papelera»).
+2. Ve a **Ajustes del Sistema → Privacidad y seguridad** y baja hasta «Seguridad»: sale «Se ha bloqueado el uso de
+   wledctl». Pulsa **Abrir igualmente** y pon tu contraseña.
+3. Vuelve a abrir wledctl y, en el aviso, pulsa **Abrir igualmente**.
+
+Solo hace falta la primera vez (y con cada versión nueva que instales). Las versiones nuevas se avisan en la web; se
+descargan e instalan igual que la primera.
 
 Al abrirla aparece un icono junto al reloj (Windows) o en la barra de menús (Mac) y se abre el navegador. La
 primera vez pide crear tu usuario. Desde el menú del icono sale la dirección para entrar desde el móvil (en la
