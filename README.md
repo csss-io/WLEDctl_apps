@@ -14,6 +14,7 @@ En [Releases](../../releases/latest), la última versión:
 |---|---|
 | Windows 10 u 11 (64 bits) | `wledctl-X.Y.Z-windows-x64-instalador.exe` (recomendado) o `wledctl-X.Y.Z-windows-x64.zip` (sin instalar) |
 | Mac con Apple Silicon (M1 o posterior) | `wledctl-X.Y.Z-mac-arm64.dmg` |
+| Mac con procesador Intel | `wledctl-X.Y.Z-mac-x86_64.dmg` |
 
 ## Instalar
 
