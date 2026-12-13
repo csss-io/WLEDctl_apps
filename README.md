@@ -31,10 +31,12 @@ dice que «no ha podido verificar que wledctl no contenga software malicioso»:
    wledctl». Pulsa **Abrir igualmente** y pon tu contraseña.
 3. Vuelve a abrir wledctl y, en el aviso, pulsa **Abrir igualmente**.
 
-Solo hace falta la primera vez (y con cada versión nueva que instales). Las versiones nuevas se avisan en la web; se
-descargan e instalan igual que la primera.
+Solo hace falta la primera vez. Después, la app se actualiza sola desde la web (Ajustes → Estado) cuando sale una
+versión nueva, sin volver a pasar por Privacidad y seguridad, siempre que esté en **Aplicaciones** (si la abres
+directamente desde el `.dmg` o desde Descargas, solo avisa).
 
-Al abrirla aparece un icono junto al reloj (Windows) o en la barra de menús (Mac) y se abre el navegador. La
+Al abrirla aparece un icono junto al reloj (Windows) o en la barra de menús (Mac) y se abre en su propia ventana
+(con Edge, que viene en Windows, o Chrome; si no hay ninguno, en el navegador). La
 primera vez pide crear tu usuario. Desde el menú del icono sale la dirección para entrar desde el móvil (en la
 misma wifi).
 
