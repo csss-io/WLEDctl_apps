@@ -40,6 +40,9 @@ Al abrirla aparece un icono junto al reloj (Windows) o en la barra de menús (Ma
 primera vez pide crear tu usuario. Desde el menú del icono sale la dirección para entrar desde el móvil (en la
 misma wifi).
 
+¿Has olvidado la contraseña? En el menú del icono, **Restablecer usuarios…**: se borran los usuarios (tus escenas,
+animaciones, pantallas e imágenes se quedan) y la app vuelve a pedirte que crees el tuyo, solo desde ese ordenador.
+
 Para montar los paneles: grábales WLED desde [install.wled.me](https://install.wled.me) (Chrome o Edge, por USB),
 dales la wifi de casa y añádelos en la web de wledctl (Ajustes → Paneles → ➕ Añadir matriz).
 
